@@ -1,436 +1,115 @@
 <div align="center">
-
 <img src="assets/voxx-logo.png" width="210" alt="VOXX DIGITAL metallic logo" />
-
 <img src="assets/cinematic/hero-3d.svg" width="100%" alt="VOXX DIGITAL — Beyond Code. Beyond Ordinary." />
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VOXX-STUDIO)
-
-[![Website](https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://voxx.site)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/voxx_site/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/voxxsite)
-[![WhatsApp Business](https://img.shields.io/badge/WhatsApp_Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918485800930)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:voxxdigital12@gmail.com)
-
-
 </div>
-
-# VOXX DIGITAL
-
-Independent digital development studio — software engineering, creative technology and intelligent automation.
-
-## Studio index
-
-- [01 / Studio identity](#01--studio-identity)
-- [02 / Engineering terminal](#02--engineering-terminal)
-- [03 / Web engineering](#03--web-engineering)
-- [04 / AI laboratory](#04--ai-laboratory)
-- [05 / Creative technology](#05--creative-technology)
-- [06 / Platform systems](#06--platform-systems)
-- [07 / Backend and data](#07--backend-and-data)
-- [08 / Cloud and delivery](#08--cloud-and-delivery)
-- [09 / Technology ecosystem](#09--technology-ecosystem)
-- [10 / System architecture](#10--system-architecture)
-- [11 / Industry solutions](#11--industry-solutions)
-- [12 / Project showcase](#12--project-showcase)
-- [13 / Engineering workflow](#13--engineering-workflow)
-- [14 / Quality principles](#14--quality-principles)
-- [15 / GitHub activity](#15--github-activity)
-- [16 / Connect with VOXX](#16--connect-with-voxx)
-
-## 01 / Studio identity
-
-<img src="assets/cinematic/section-01.svg" width="100%" alt="Studio identity" />
-
-Independent digital development studio.
-
-We bring design and engineering together to create purposeful digital experiences.
-
-### Mission
-
-Build understandable, adaptable software around real user needs.
-
-### Vision
-
-Make thoughtful digital technology accessible to businesses and creators.
-
-
-## 02 / Engineering terminal
-
-<img src="assets/cinematic/section-02.svg" width="100%" alt="Engineering terminal" />
-
-Systems thinking / creative execution.
-
-<img src="assets/cinematic/terminal.svg" width="100%" alt="Studio engineering principles terminal" />
-
-The console is a visual brand statement, not a live system status display.
-
-
-## 03 / Web engineering
-
-<img src="assets/cinematic/section-03.svg" width="100%" alt="Web engineering" />
-
-Responsive digital experiences.
-
-### Websites
-
-<img src="assets/cinematic/capability-01.svg" width="65%" alt="Websites" />
-
-Responsive layouts, semantic markup and clear navigation.
-
-**Example applications:** Landing pages; portfolios; company websites.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### Web applications
-
-<img src="assets/cinematic/capability-02.svg" width="65%" alt="Web applications" />
-
-Stateful interfaces and application workflows.
-
-**Example applications:** Customer portals; internal tools; dashboards.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### E-commerce
-
-<img src="assets/cinematic/capability-03.svg" width="65%" alt="E-commerce" />
-
-Product discovery and checkout integrations.
-
-**Example applications:** Catalogues; storefronts; order interfaces.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### UI systems
-
-<img src="assets/cinematic/capability-04.svg" width="65%" alt="UI systems" />
-
-Reusable components and visual consistency.
-
-**Example applications:** Design systems; responsive components.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-
-## 04 / AI laboratory
-
-<img src="assets/cinematic/section-04.svg" width="100%" alt="AI laboratory" />
-
-Intelligent workflows and integrations.
-
-### AI integration
-
-<img src="assets/cinematic/capability-05.svg" width="65%" alt="AI integration" />
-
-Model-backed features with review and safeguards.
-
-**Example applications:** Assistants; summarization; classification.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### Workflow automation
-
-<img src="assets/cinematic/capability-06.svg" width="65%" alt="Workflow automation" />
-
-Connect routine tasks through approved integrations.
-
-**Example applications:** Notifications; reporting; data synchronization.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### API integration
-
-<img src="assets/cinematic/capability-07.svg" width="65%" alt="API integration" />
-
-Connect services through documented interfaces.
-
-**Example applications:** Webhooks; REST APIs; third-party services.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-
-## 05 / Creative technology
-
-<img src="assets/cinematic/section-05.svg" width="100%" alt="Creative technology" />
-
-Immersive interfaces and motion.
-
-### Creative 3D web
-
-<img src="assets/cinematic/capability-08.svg" width="65%" alt="Creative 3D web" />
-
-Spatial experiences with performance fallbacks.
-
-**Example applications:** WebGL concepts; interactive product displays.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### Motion design
-
-<img src="assets/cinematic/capability-09.svg" width="65%" alt="Motion design" />
-
-Purposeful transitions and reduced-motion alternatives.
-
-**Example applications:** Microinteractions; animated interfaces.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-
-## 06 / Platform systems
-
-<img src="assets/cinematic/section-06.svg" width="100%" alt="Platform systems" />
-
-Business software and SaaS.
-
-### SaaS foundations
-
-<img src="assets/cinematic/capability-10.svg" width="65%" alt="SaaS foundations" />
-
-Account and workspace-oriented software.
-
-**Example applications:** Subscription interfaces; tenant-aware design.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### Business dashboards
-
-<img src="assets/cinematic/capability-11.svg" width="65%" alt="Business dashboards" />
-
-Readable operational and analytical views.
-
-**Example applications:** Reporting; filters; data visualization.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### Authentication
-
-<img src="assets/cinematic/capability-12.svg" width="65%" alt="Authentication" />
-
-Identity and permission-aware application design.
-
-**Example applications:** Sign-in; role-based access; session handling.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-
-## 07 / Backend and data
-
-<img src="assets/cinematic/section-07.svg" width="100%" alt="Backend and data" />
-
-Reliable application foundations.
-
-### Database design
-
-<img src="assets/cinematic/capability-13.svg" width="65%" alt="Database design" />
-
-Structured data and maintainable schemas.
-
-**Example applications:** Relational models; migrations; validation.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### Backend services
-
-<img src="assets/cinematic/capability-14.svg" width="65%" alt="Backend services" />
-
-Application logic and documented interfaces.
-
-**Example applications:** REST endpoints; background jobs.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-
-## 08 / Cloud and delivery
-
-<img src="assets/cinematic/section-08.svg" width="100%" alt="Cloud and delivery" />
-
-Deployment and operational readiness.
-
-### Cloud deployment
-
-<img src="assets/cinematic/capability-15.svg" width="65%" alt="Cloud deployment" />
-
-Repeatable deployment and environment configuration.
-
-**Example applications:** Hosting; build pipelines; environment variables.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-### Maintenance
-
-<img src="assets/cinematic/capability-16.svg" width="65%" alt="Maintenance" />
-
-Iterative improvement and operational visibility.
-
-**Example applications:** Bug fixes; documentation; monitoring.
-
-**Delivery focus:** agree on requirements, implement the core workflow, and validate it against the intended use.
-
-
-## 09 / Technology ecosystem
-
-<img src="assets/cinematic/section-09.svg" width="100%" alt="Technology ecosystem" />
-
-Tools across the engineering stack.
-
-The following ecosystem describes tools relevant to our development approach; project stacks vary.
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nextjs&theme=dark" alt="html,css,js,ts,react,vite,nextjs" />
-
-Tools shown are potential project choices, not certifications.
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,php,django,fastapi&theme=dark" alt="nodejs,express,python,php,django,fastapi" />
-
-Tools shown are potential project choices, not certifications.
-
-### Data
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,redis&theme=dark" alt="postgres,mysql,supabase,redis" />
-
-Tools shown are potential project choices, not certifications.
-
-### Creative
-
-<img src="https://skillicons.dev/icons?i=threejs,blender,figma&theme=dark" alt="threejs,blender,figma" />
-
-Tools shown are potential project choices, not certifications.
-
-### Delivery
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,linux,vscode&theme=dark" alt="git,github,docker,vercel,linux,vscode" />
-
-Tools shown are potential project choices, not certifications.
-
-
-## 10 / System architecture
-
-<img src="assets/cinematic/section-10.svg" width="100%" alt="System architecture" />
-
-Modular foundations.
-
-<img src="assets/cinematic/architecture.svg" width="100%" alt="Interface, services, data and delivery architecture" />
-
-The architecture is illustrative, not a claim about any deployed project.
-
-
-## 11 / Industry solutions
-
-<img src="assets/cinematic/section-11.svg" width="100%" alt="Industry solutions" />
-
-Purpose-built digital experiences.
-
-### Hospitality
-
-Guest-facing sites, enquiry forms and operational dashboard concepts.
-
-### Retail
-
-Product catalogues, storefronts and inventory interfaces.
-
-### Startups
-
-MVPs, landing pages and product validation.
-
-### Professional services
-
-Service websites, booking integrations and reporting.
-
-
-## 12 / Project showcase
-
-<img src="assets/cinematic/section-12.svg" width="100%" alt="Project showcase" />
-
-Explore public development work.
-
-[Explore public repositories](https://github.com/VOXX-STUDIO?tab=repositories)
-
-Project case studies will be added when public evidence is available.
-
-
-## 13 / Engineering workflow
-
-<img src="assets/cinematic/section-13.svg" width="100%" alt="Engineering workflow" />
-
-From discovery to iteration.
-
-### Discover
-
-Clarify audience, requirements and success criteria.
-
-### Design
-
-Map flows, prototype interfaces and agree on scope.
-
-### Engineer
-
-Implement modular components and documented integrations.
-
-### Validate
-
-Test core journeys, accessibility and failure states.
-
-### Deliver
-
-Deploy with clear configuration and handover notes.
-
-### Evolve
-
-Review feedback and prioritize improvements.
-
-
-## 14 / Quality principles
-
-<img src="assets/cinematic/section-14.svg" width="100%" alt="Quality principles" />
-
-Maintainable and accessible systems.
-
-- Accessible interfaces and readable content.
-
-- Explicit permissions and careful handling of data.
-
-- Maintainable code, clear documentation and repeatable builds.
-
-- Performance budgets and graceful degradation.
-
-
-## 15 / GitHub activity
-
-<img src="assets/cinematic/section-15.svg" width="100%" alt="GitHub activity" />
-
-Public engineering footprint.
-
-[View GitHub contributions](https://github.com/VOXX-STUDIO)
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VOXX-STUDIO&amp;bg_color=08090c&amp;color=ffffff&amp;line=ff3155&amp;point=ffffff&amp;hide_border=true" alt="Public contribution graph" />
-
-External graph availability depends on its provider.
-
-
-## 16 / Connect with VOXX
-
-<img src="assets/cinematic/section-16.svg" width="100%" alt="Connect with VOXX" />
-
-Business enquiries and collaboration.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VOXX-STUDIO)
-
-[![Website](https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://voxx.site)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/voxx_site/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/voxxsite)
-[![WhatsApp Business](https://img.shields.io/badge/WhatsApp_Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918485800930)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:voxxdigital12@gmail.com)
-
-
-
-For project enquiries, share your goals, preferred timeline and requirements.
-
-<img src="assets/cinematic/closing.svg" width="100%" alt="Build what comes next" />
 
 <div align="center">
-<img src="assets/footer.svg" width="100%" alt="VOXX DIGITAL footer" />
+<a href="https://voxx.site"><img src="assets/immersive/social-0.svg" width="31%" alt="Website" /></a>
+<a href="https://www.instagram.com/voxx_site/"><img src="assets/immersive/social-1.svg" width="31%" alt="Instagram" /></a>
+<a href="https://t.me/voxxsite"><img src="assets/immersive/social-2.svg" width="31%" alt="Telegram" /></a>
+<a href="https://wa.me/918485800930"><img src="assets/immersive/social-3.svg" width="31%" alt="WhatsApp" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img src="assets/immersive/social-4.svg" width="31%" alt="GitHub" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img src="assets/immersive/social-5.svg" width="31%" alt="Email" /></a>
 </div>
+
+<div align="center">
+<a href="#voxx-01"><img src="assets/immersive/nav-01.svg" width="48%" alt="Studio identity" /></a>
+<a href="#voxx-02"><img src="assets/immersive/nav-02.svg" width="48%" alt="Engineering terminal" /></a>
+<a href="#voxx-03"><img src="assets/immersive/nav-03.svg" width="48%" alt="Web engineering" /></a>
+<a href="#voxx-04"><img src="assets/immersive/nav-04.svg" width="48%" alt="AI laboratory" /></a>
+<a href="#voxx-05"><img src="assets/immersive/nav-05.svg" width="48%" alt="Creative technology" /></a>
+<a href="#voxx-06"><img src="assets/immersive/nav-06.svg" width="48%" alt="Platform systems" /></a>
+<a href="#voxx-07"><img src="assets/immersive/nav-07.svg" width="48%" alt="Backend and data" /></a>
+<a href="#voxx-08"><img src="assets/immersive/nav-08.svg" width="48%" alt="Cloud and delivery" /></a>
+<a href="#voxx-09"><img src="assets/immersive/nav-09.svg" width="48%" alt="Technology ecosystem" /></a>
+<a href="#voxx-10"><img src="assets/immersive/nav-10.svg" width="48%" alt="System architecture" /></a>
+<a href="#voxx-11"><img src="assets/immersive/nav-11.svg" width="48%" alt="Industry solutions" /></a>
+<a href="#voxx-12"><img src="assets/immersive/nav-12.svg" width="48%" alt="Project showcase" /></a>
+<a href="#voxx-13"><img src="assets/immersive/nav-13.svg" width="48%" alt="Engineering workflow" /></a>
+<a href="#voxx-14"><img src="assets/immersive/nav-14.svg" width="48%" alt="Quality principles" /></a>
+<a href="#voxx-15"><img src="assets/immersive/nav-15.svg" width="48%" alt="GitHub activity" /></a>
+<a href="#voxx-16"><img src="assets/immersive/nav-16.svg" width="48%" alt="Connect with VOXX" /></a>
+</div>
+
+<a name="voxx-01"></a>
+
+<img src="assets/immersive/panel-01.svg" width="100%" alt="Studio identity — Overview: Independent digital development studio. We bring design and engineering together to create purposeful digital experiences.; Mission: Build understandable, adaptable software around real user needs.; Vision: Make thoughtful digital technology accessible to businesses and creators." />
+
+<a name="voxx-02"></a>
+
+<img src="assets/immersive/panel-02.svg" width="100%" alt="Engineering terminal — Overview: Systems thinking / creative execution. The console is a visual brand statement, not a live system status display." />
+
+<img src="assets/cinematic/terminal.svg" width="100%" alt="Illustrative Engineering terminal" />
+
+<a name="voxx-03"></a>
+
+<img src="assets/immersive/panel-03.svg" width="100%" alt="Web engineering — Overview: Responsive digital experiences.; Websites: Responsive layouts, semantic markup and clear navigation. Applications: Landing pages; portfolios; company websites.; Web applications: Stateful interfaces and application workflows. Applications: Customer portals; internal tools; dashboards.; E-commerce: Product discovery and checkout integrations. Applications: Catalogues; storefronts; order interfaces.; UI systems: Reusable components and visual consistency. Applications: Design systems; responsive components." />
+
+<a name="voxx-04"></a>
+
+<img src="assets/immersive/panel-04.svg" width="100%" alt="AI laboratory — Overview: Intelligent workflows and integrations.; AI integration: Model-backed features with review and safeguards. Applications: Assistants; summarization; classification.; Workflow automation: Connect routine tasks through approved integrations. Applications: Notifications; reporting; data synchronization.; API integration: Connect services through documented interfaces. Applications: Webhooks; REST APIs; third-party services." />
+
+<a name="voxx-05"></a>
+
+<img src="assets/immersive/panel-05.svg" width="100%" alt="Creative technology — Overview: Immersive interfaces and motion.; Creative 3D web: Spatial experiences with performance fallbacks. Applications: WebGL concepts; interactive product displays.; Motion design: Purposeful transitions and reduced-motion alternatives. Applications: Microinteractions; animated interfaces." />
+
+<a name="voxx-06"></a>
+
+<img src="assets/immersive/panel-06.svg" width="100%" alt="Platform systems — Overview: Business software and SaaS.; SaaS foundations: Account and workspace-oriented software. Applications: Subscription interfaces; tenant-aware design.; Business dashboards: Readable operational and analytical views. Applications: Reporting; filters; data visualization.; Authentication: Identity and permission-aware application design. Applications: Sign-in; role-based access; session handling." />
+
+<a name="voxx-07"></a>
+
+<img src="assets/immersive/panel-07.svg" width="100%" alt="Backend and data — Overview: Reliable application foundations.; Database design: Structured data and maintainable schemas. Applications: Relational models; migrations; validation.; Backend services: Application logic and documented interfaces. Applications: REST endpoints; background jobs." />
+
+<a name="voxx-08"></a>
+
+<img src="assets/immersive/panel-08.svg" width="100%" alt="Cloud and delivery — Overview: Deployment and operational readiness.; Cloud deployment: Repeatable deployment and environment configuration. Applications: Hosting; build pipelines; environment variables.; Maintenance: Iterative improvement and operational visibility. Applications: Bug fixes; documentation; monitoring." />
+
+<a name="voxx-09"></a>
+
+<img src="assets/immersive/panel-09.svg" width="100%" alt="Technology ecosystem — Frontend: HTML / CSS / JavaScript / TypeScript / React / Vite / Next.js; Backend: Node.js / Express / Python / PHP / Django / FastAPI; Data: PostgreSQL / MySQL / Supabase / Redis; Creative: Three.js / Blender / Figma; Delivery: Git / GitHub / Docker / Vercel / Linux / VS Code; Stack selection: Tools are selected according to project requirements." />
+
+<a name="voxx-10"></a>
+
+<img src="assets/immersive/panel-10.svg" width="100%" alt="System architecture — Overview: Modular foundations. The architecture is illustrative, not a claim about any deployed project." />
+
+<img src="assets/cinematic/architecture.svg" width="100%" alt="Illustrative System architecture" />
+
+<a name="voxx-11"></a>
+
+<img src="assets/immersive/panel-11.svg" width="100%" alt="Industry solutions — Overview: Purpose-built digital experiences.; Hospitality: Guest-facing sites, enquiry forms and operational dashboard concepts.; Retail: Product catalogues, storefronts and inventory interfaces.; Startups: MVPs, landing pages and product validation.; Professional services: Service websites, booking integrations and reporting." />
+
+<a name="voxx-12"></a>
+
+<img src="assets/immersive/panel-12.svg" width="100%" alt="Project showcase — Explore the work: Browse public repositories and ongoing development." />
+
+<a href="https://github.com/VOXX-DIGITAL?tab=repositories"><img src="assets/immersive/browse-12.svg" width="60%" alt="Project showcase" /></a>
+
+<a name="voxx-13"></a>
+
+<img src="assets/immersive/panel-13.svg" width="100%" alt="Engineering workflow — Overview: From discovery to iteration.; Discover: Clarify audience, requirements and success criteria.; Design: Map flows, prototype interfaces and agree on scope.; Engineer: Implement modular components and documented integrations.; Validate: Test core journeys, accessibility and failure states.; Deliver: Deploy with clear configuration and handover notes.; Evolve: Review feedback and prioritize improvements." />
+
+<a name="voxx-14"></a>
+
+<img src="assets/immersive/panel-14.svg" width="100%" alt="Quality principles — Principle 1: Accessible interfaces and readable content.; Principle 2: Explicit permissions and careful handling of data.; Principle 3: Maintainable code, clear documentation and repeatable builds.; Principle 4: Performance budgets and graceful degradation." />
+
+<a name="voxx-15"></a>
+
+<img src="assets/immersive/panel-15.svg" width="100%" alt="GitHub activity — Engineering footprint: View current public activity directly on GitHub." />
+
+<a href="https://github.com/VOXX-DIGITAL"><img src="assets/immersive/browse-15.svg" width="60%" alt="GitHub activity" /></a>
+
+<a name="voxx-16"></a>
+
+<img src="assets/immersive/panel-16.svg" width="100%" alt="Connect with VOXX — Start a conversation: Share your project goals, timeline and requirements." />
+
+<div align="center">
+<a href="https://voxx.site"><img src="assets/immersive/social-0.svg" width="31%" alt="Website" /></a>
+<a href="https://www.instagram.com/voxx_site/"><img src="assets/immersive/social-1.svg" width="31%" alt="Instagram" /></a>
+<a href="https://t.me/voxxsite"><img src="assets/immersive/social-2.svg" width="31%" alt="Telegram" /></a>
+<a href="https://wa.me/918485800930"><img src="assets/immersive/social-3.svg" width="31%" alt="WhatsApp" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img src="assets/immersive/social-4.svg" width="31%" alt="GitHub" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img src="assets/immersive/social-5.svg" width="31%" alt="Email" /></a>
+</div>
+
+<img src="assets/cinematic/closing.svg" width="100%" alt="Build what comes next" />
