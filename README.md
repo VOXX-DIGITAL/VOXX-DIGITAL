@@ -7,6 +7,7 @@
 <a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-229ed9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://wa.me/918485800930"><img src="https://img.shields.io/badge/WhatsApp%20Business-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp Business" /></a>
 <a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -38,23 +39,57 @@ Technology ecosystem for current and prospective projects; inclusion does not im
 
 <p align="center"><b>FRONTEND</b></p>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,angular,svelte,vite,tailwind,bootstrap,threejs&amp;perline=6&amp;theme=dark" alt="html,css,js,ts,react,nextjs,vue,angular,svelte,vite,tailwind,bootstrap,threejs" /></p>
+<div align="center">
+<p><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="44" alt="HTML" /> <code>HTML</code> <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="44" alt="CSS" /> <code>CSS</code></p>
+<p><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="44" alt="JavaScript" /> <code>JavaScript</code> <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="44" alt="TypeScript" /> <code>TypeScript</code></p>
+<p><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="44" alt="React" /> <code>React</code> <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="44" alt="Next.js" /> <code>Next.js</code></p>
+<p><img src="https://skillicons.dev/icons?i=vue&amp;theme=dark" width="44" alt="Vue" /> <code>Vue</code> <img src="https://skillicons.dev/icons?i=angular&amp;theme=dark" width="44" alt="Angular" /> <code>Angular</code></p>
+<p><img src="https://skillicons.dev/icons?i=svelte&amp;theme=dark" width="44" alt="Svelte" /> <code>Svelte</code> <img src="https://skillicons.dev/icons?i=vite&amp;theme=dark" width="44" alt="Vite" /> <code>Vite</code></p>
+<p><img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" width="44" alt="Tailwind CSS" /> <code>Tailwind CSS</code> <img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=dark" width="44" alt="Bootstrap" /> <code>Bootstrap</code></p>
+<p><img src="https://skillicons.dev/icons?i=threejs&amp;theme=dark" width="44" alt="Three.js" /> <code>Three.js</code></p>
+</div>
 
 <p align="center"><b>BACKEND</b></p>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,python,php,java,django,fastapi,flask,laravel,go,rust,nestjs&amp;perline=6&amp;theme=dark" alt="nodejs,express,python,php,java,django,fastapi,flask,laravel,go,rust,nestjs" /></p>
+<div align="center">
+<p><img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="44" alt="Node.js" /> <code>Node.js</code> <img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="44" alt="Express" /> <code>Express</code></p>
+<p><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="44" alt="Python" /> <code>Python</code> <img src="https://skillicons.dev/icons?i=php&amp;theme=dark" width="44" alt="PHP" /> <code>PHP</code></p>
+<p><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="44" alt="Java" /> <code>Java</code> <img src="https://skillicons.dev/icons?i=django&amp;theme=dark" width="44" alt="Django" /> <code>Django</code></p>
+<p><img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="44" alt="FastAPI" /> <code>FastAPI</code> <img src="https://skillicons.dev/icons?i=flask&amp;theme=dark" width="44" alt="Flask" /> <code>Flask</code></p>
+<p><img src="https://skillicons.dev/icons?i=laravel&amp;theme=dark" width="44" alt="Laravel" /> <code>Laravel</code> <img src="https://skillicons.dev/icons?i=go&amp;theme=dark" width="44" alt="Go" /> <code>Go</code></p>
+<p><img src="https://skillicons.dev/icons?i=rust&amp;theme=dark" width="44" alt="Rust" /> <code>Rust</code> <img src="https://skillicons.dev/icons?i=nestjs&amp;theme=dark" width="44" alt="NestJS" /> <code>NestJS</code></p>
+</div>
 
 <p align="center"><b>DATA</b></p>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,mongodb,redis,firebase,sqlite,prisma&amp;perline=6&amp;theme=dark" alt="supabase,postgres,mysql,mongodb,redis,firebase,sqlite,prisma" /></p>
+<div align="center">
+<p><img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" width="44" alt="Supabase" /> <code>Supabase</code> <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="44" alt="PostgreSQL" /> <code>PostgreSQL</code></p>
+<p><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="44" alt="MySQL" /> <code>MySQL</code> <img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" width="44" alt="MongoDB" /> <code>MongoDB</code></p>
+<p><img src="https://skillicons.dev/icons?i=redis&amp;theme=dark" width="44" alt="Redis" /> <code>Redis</code> <img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="44" alt="Firebase" /> <code>Firebase</code></p>
+<p><img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="44" alt="SQLite" /> <code>SQLite</code> <img src="https://skillicons.dev/icons?i=prisma&amp;theme=dark" width="44" alt="Prisma" /> <code>Prisma</code></p>
+</div>
 
 <p align="center"><b>INFRASTRUCTURE</b></p>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,linux,aws,gcp,azure,vercel,cloudflare,nginx&amp;perline=6&amp;theme=dark" alt="git,github,githubactions,docker,kubernetes,linux,aws,gcp,azure,vercel,cloudflare,nginx" /></p>
+<div align="center">
+<p><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="44" alt="Git" /> <code>Git</code> <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="44" alt="GitHub" /> <code>GitHub</code></p>
+<p><img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="44" alt="GitHub Actions" /> <code>GitHub Actions</code> <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="44" alt="Docker" /> <code>Docker</code></p>
+<p><img src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" width="44" alt="Kubernetes" /> <code>Kubernetes</code> <img src="https://skillicons.dev/icons?i=linux&amp;theme=dark" width="44" alt="Linux" /> <code>Linux</code></p>
+<p><img src="https://skillicons.dev/icons?i=aws&amp;theme=dark" width="44" alt="AWS" /> <code>AWS</code> <img src="https://skillicons.dev/icons?i=gcp&amp;theme=dark" width="44" alt="Google Cloud" /> <code>Google Cloud</code></p>
+<p><img src="https://skillicons.dev/icons?i=azure&amp;theme=dark" width="44" alt="Azure" /> <code>Azure</code> <img src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" width="44" alt="Vercel" /> <code>Vercel</code></p>
+<p><img src="https://skillicons.dev/icons?i=cloudflare&amp;theme=dark" width="44" alt="Cloudflare" /> <code>Cloudflare</code> <img src="https://skillicons.dev/icons?i=nginx&amp;theme=dark" width="44" alt="Nginx" /> <code>Nginx</code></p>
+</div>
 
 <p align="center"><b>DEVELOPER & CREATIVE</b></p>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=vscode,androidstudio,postman,figma,blender,ps,ai,idea,gradle,npm,pnpm,bash&amp;perline=6&amp;theme=dark" alt="vscode,androidstudio,postman,figma,blender,ps,ai,idea,gradle,npm,pnpm,bash" /></p>
+<div align="center">
+<p><img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="44" alt="VS Code" /> <code>VS Code</code> <img src="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark" width="44" alt="Android Studio" /> <code>Android Studio</code></p>
+<p><img src="https://skillicons.dev/icons?i=postman&amp;theme=dark" width="44" alt="Postman" /> <code>Postman</code> <img src="https://skillicons.dev/icons?i=figma&amp;theme=dark" width="44" alt="Figma" /> <code>Figma</code></p>
+<p><img src="https://skillicons.dev/icons?i=blender&amp;theme=dark" width="44" alt="Blender" /> <code>Blender</code> <img src="https://skillicons.dev/icons?i=ps&amp;theme=dark" width="44" alt="Photoshop" /> <code>Photoshop</code></p>
+<p><img src="https://skillicons.dev/icons?i=ai&amp;theme=dark" width="44" alt="Illustrator" /> <code>Illustrator</code> <img src="https://skillicons.dev/icons?i=idea&amp;theme=dark" width="44" alt="IntelliJ IDEA" /> <code>IntelliJ IDEA</code></p>
+<p><img src="https://skillicons.dev/icons?i=gradle&amp;theme=dark" width="44" alt="Gradle" /> <code>Gradle</code> <img src="https://skillicons.dev/icons?i=npm&amp;theme=dark" width="44" alt="npm" /> <code>npm</code></p>
+<p><img src="https://skillicons.dev/icons?i=pnpm&amp;theme=dark" width="44" alt="pnpm" /> <code>pnpm</code> <img src="https://skillicons.dev/icons?i=bash&amp;theme=dark" width="44" alt="Bash" /> <code>Bash</code></p>
+</div>
 
 <p align="center"><img src="assets/nexus/ai.svg" width="100%" alt="ai" /></p>
 
@@ -80,6 +115,9 @@ AI-assisted development includes prototyping, structured outputs, integration de
 
 <p align="center"><img src="assets/nexus/activity.svg" width="100%" alt="activity" /></p>
 
+<details>
+<summary><b>Explore contribution graphics, statistics and languages</b></summary>
+
 <p align="center"><img src="assets/nexus/stats.svg" width="100%" alt="stats" /></p>
 
 <p align="center"><img src="assets/nexus/languages.svg" width="100%" alt="languages" /></p>
@@ -88,18 +126,23 @@ AI-assisted development includes prototyping, structured outputs, integration de
 
 <p align="center"><img src="assets/nexus/snake.svg" width="100%" alt="snake" /></p>
 
+</details>
+
 [View public GitHub activity](https://github.com/VOXX-DIGITAL)
 
-<p align="center"><img src="assets/nexus/connect.svg" width="100%" alt="connect" /></p>
+<p align="center"><img src="assets/nexus/footer-0.svg" width="100%" alt="Build the future" /></p>
+<p align="center"><img src="assets/nexus/footer-1.svg" width="100%" alt="Design develop disrupt" /></p>
+<p align="center"><img src="assets/nexus/footer-2.svg" width="100%" alt="Let’s create together" /></p>
 
 <p align="center">
 <a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-229ed9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://wa.me/918485800930"><img src="https://img.shields.io/badge/WhatsApp%20Business-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp Business" /></a>
 <a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 For project enquiries, share your goals, scope and preferred timeline.
 
-<p align="center"><b>BEYOND CODE. BEYOND ORDINARY.</b></p>
+<p align="center"><a href="https://voxx.site"><img src="assets/nexus/footer-final.svg" width="100%" alt="VOXX DIGITAL — Beyond Code. Beyond Ordinary." /></a></p>
