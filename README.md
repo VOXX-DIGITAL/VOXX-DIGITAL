@@ -1,115 +1,72 @@
-<div align="center">
-<img src="assets/voxx-logo.png" width="210" alt="VOXX DIGITAL metallic logo" />
-<img src="assets/cinematic/hero-3d.svg" width="100%" alt="VOXX DIGITAL — Beyond Code. Beyond Ordinary." />
-</div>
+<p align="center"><img src="assets/logo.png" width="260" alt="VOXX DIGITAL circular logo" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=440&lines=BEYOND+CODE.;BEYOND+ORDINARY.;BUILD.+AUTOMATE.+SCALE." alt="Beyond Code. Beyond Ordinary." /></p>
+<p align="center">
+<a href="https://voxx.site"><img alt="Website" src="https://img.shields.io/badge/Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://instagram.com/voxx_site/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://t.me/voxxsite"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-<div align="center">
-<a href="https://voxx.site"><img src="assets/immersive/social-0.svg" width="31%" alt="Website" /></a>
-<a href="https://www.instagram.com/voxx_site/"><img src="assets/immersive/social-1.svg" width="31%" alt="Instagram" /></a>
-<a href="https://t.me/voxxsite"><img src="assets/immersive/social-2.svg" width="31%" alt="Telegram" /></a>
-<a href="https://wa.me/918485800930"><img src="assets/immersive/social-3.svg" width="31%" alt="WhatsApp" /></a>
-<a href="https://github.com/VOXX-DIGITAL"><img src="assets/immersive/social-4.svg" width="31%" alt="GitHub" /></a>
-<a href="mailto:voxxdigital12@gmail.com"><img src="assets/immersive/social-5.svg" width="31%" alt="Email" /></a>
-</div>
+<p align="center"><img src="assets/studio.svg" width="100%" alt="Studio" /></p>
+**Design × Engineering × Intelligence**
 
-<div align="center">
-<a href="#voxx-01"><img src="assets/immersive/nav-01.svg" width="48%" alt="Studio identity" /></a>
-<a href="#voxx-02"><img src="assets/immersive/nav-02.svg" width="48%" alt="Engineering terminal" /></a>
-<a href="#voxx-03"><img src="assets/immersive/nav-03.svg" width="48%" alt="Web engineering" /></a>
-<a href="#voxx-04"><img src="assets/immersive/nav-04.svg" width="48%" alt="AI laboratory" /></a>
-<a href="#voxx-05"><img src="assets/immersive/nav-05.svg" width="48%" alt="Creative technology" /></a>
-<a href="#voxx-06"><img src="assets/immersive/nav-06.svg" width="48%" alt="Platform systems" /></a>
-<a href="#voxx-07"><img src="assets/immersive/nav-07.svg" width="48%" alt="Backend and data" /></a>
-<a href="#voxx-08"><img src="assets/immersive/nav-08.svg" width="48%" alt="Cloud and delivery" /></a>
-<a href="#voxx-09"><img src="assets/immersive/nav-09.svg" width="48%" alt="Technology ecosystem" /></a>
-<a href="#voxx-10"><img src="assets/immersive/nav-10.svg" width="48%" alt="System architecture" /></a>
-<a href="#voxx-11"><img src="assets/immersive/nav-11.svg" width="48%" alt="Industry solutions" /></a>
-<a href="#voxx-12"><img src="assets/immersive/nav-12.svg" width="48%" alt="Project showcase" /></a>
-<a href="#voxx-13"><img src="assets/immersive/nav-13.svg" width="48%" alt="Engineering workflow" /></a>
-<a href="#voxx-14"><img src="assets/immersive/nav-14.svg" width="48%" alt="Quality principles" /></a>
-<a href="#voxx-15"><img src="assets/immersive/nav-15.svg" width="48%" alt="GitHub activity" /></a>
-<a href="#voxx-16"><img src="assets/immersive/nav-16.svg" width="48%" alt="Connect with VOXX" /></a>
-</div>
+VOXX DIGITAL explores full-stack development, creative web experiences and intelligent automation. Our focus is practical software with a distinctive visual identity.
 
-<a name="voxx-01"></a>
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Stack" /></p>
+The following is a technology ecosystem for current and prospective projects, not a claim of mastery of every tool.
 
-<img src="assets/immersive/panel-01.svg" width="100%" alt="Studio identity — Overview: Independent digital development studio. We bring design and engineering together to create purposeful digital experiences.; Mission: Build understandable, adaptable software around real user needs.; Vision: Make thoughtful digital technology accessible to businesses and creators." />
+<p align="center"><b>FRONTEND</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nextjs,tailwind,threejs&perline=6&theme=dark" alt="html,css,js,ts,react,vite,nextjs,tailwind,threejs" /></p>
 
-<a name="voxx-02"></a>
+<p align="center"><b>BACKEND</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,python,php,java,django,fastapi&perline=6&theme=dark" alt="nodejs,express,python,php,java,django,fastapi" /></p>
 
-<img src="assets/immersive/panel-02.svg" width="100%" alt="Engineering terminal — Overview: Systems thinking / creative execution. The console is a visual brand statement, not a live system status display." />
+<p align="center"><b>DATA</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,mongodb,redis,firebase&perline=6&theme=dark" alt="supabase,postgres,mysql,mongodb,redis,firebase" /></p>
 
-<img src="assets/cinematic/terminal.svg" width="100%" alt="Illustrative Engineering terminal" />
+<p align="center"><b>INFRASTRUCTURE</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,cloudflare,aws,gcp&perline=6&theme=dark" alt="git,github,docker,linux,vercel,cloudflare,aws,gcp" /></p>
 
-<a name="voxx-03"></a>
+<p align="center"><b>CREATIVE & DEVELOPMENT</b></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=figma,blender,vscode,androidstudio,postman&perline=6&theme=dark" alt="figma,blender,vscode,androidstudio,postman" /></p>
 
-<img src="assets/immersive/panel-03.svg" width="100%" alt="Web engineering — Overview: Responsive digital experiences.; Websites: Responsive layouts, semantic markup and clear navigation. Applications: Landing pages; portfolios; company websites.; Web applications: Stateful interfaces and application workflows. Applications: Customer portals; internal tools; dashboards.; E-commerce: Product discovery and checkout integrations. Applications: Catalogues; storefronts; order interfaces.; UI systems: Reusable components and visual consistency. Applications: Design systems; responsive components." />
+<p align="center"><img src="assets/ai.svg" width="100%" alt="Ai" /></p>
+<p align="center">
+<img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img alt="Codex" src="https://img.shields.io/badge/Codex-111827?style=for-the-badge&logo=openai&logoColor=white" />
+<img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img alt="Groq" src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" />
+</p>
+AI-assisted prototyping, API integrations, workflow automation and developer tooling.
 
-<a name="voxx-04"></a>
+<p align="center"><img src="assets/services.svg" width="100%" alt="Services" /></p>
 
-<img src="assets/immersive/panel-04.svg" width="100%" alt="AI laboratory — Overview: Intelligent workflows and integrations.; AI integration: Model-backed features with review and safeguards. Applications: Assistants; summarization; classification.; Workflow automation: Connect routine tasks through approved integrations. Applications: Notifications; reporting; data synchronization.; API integration: Connect services through documented interfaces. Applications: Webhooks; REST APIs; third-party services." />
+**Web engineering** — Responsive websites, dashboards and full-stack applications.
 
-<a name="voxx-05"></a>
+**Creative technology** — Interactive interfaces, motion design and 3D web concepts.
 
-<img src="assets/immersive/panel-05.svg" width="100%" alt="Creative technology — Overview: Immersive interfaces and motion.; Creative 3D web: Spatial experiences with performance fallbacks. Applications: WebGL concepts; interactive product displays.; Motion design: Purposeful transitions and reduced-motion alternatives. Applications: Microinteractions; animated interfaces." />
+**Platform systems** — SaaS prototypes, business tools and integrations.
 
-<a name="voxx-06"></a>
+**Backend & data** — API design, authentication and database architecture.
 
-<img src="assets/immersive/panel-06.svg" width="100%" alt="Platform systems — Overview: Business software and SaaS.; SaaS foundations: Account and workspace-oriented software. Applications: Subscription interfaces; tenant-aware design.; Business dashboards: Readable operational and analytical views. Applications: Reporting; filters; data visualization.; Authentication: Identity and permission-aware application design. Applications: Sign-in; role-based access; session handling." />
+**Cloud delivery** — Deployment workflows, monitoring and maintainability.
 
-<a name="voxx-07"></a>
+<p align="center"><img src="assets/workflow.svg" width="100%" alt="Workflow" /></p>
+```mermaid
+flowchart LR
+ A[Discover] --> B[Design] --> C[Build] --> D[Validate] --> E[Deploy]
+```
 
-<img src="assets/immersive/panel-07.svg" width="100%" alt="Backend and data — Overview: Reliable application foundations.; Database design: Structured data and maintainable schemas. Applications: Relational models; migrations; validation.; Backend services: Application logic and documented interfaces. Applications: REST endpoints; background jobs." />
+<p align="center"><img src="assets/activity.svg" width="100%" alt="Activity" /></p>
+<p align="center"><a href="https://github.com/VOXX-DIGITAL?tab=repositories"><img src="https://img.shields.io/badge/Explore-public%20repositories-6366F1?style=for-the-badge&logo=github" alt="Explore repositories" /></a></p>
 
-<a name="voxx-08"></a>
-
-<img src="assets/immersive/panel-08.svg" width="100%" alt="Cloud and delivery — Overview: Deployment and operational readiness.; Cloud deployment: Repeatable deployment and environment configuration. Applications: Hosting; build pipelines; environment variables.; Maintenance: Iterative improvement and operational visibility. Applications: Bug fixes; documentation; monitoring." />
-
-<a name="voxx-09"></a>
-
-<img src="assets/immersive/panel-09.svg" width="100%" alt="Technology ecosystem — Frontend: HTML / CSS / JavaScript / TypeScript / React / Vite / Next.js; Backend: Node.js / Express / Python / PHP / Django / FastAPI; Data: PostgreSQL / MySQL / Supabase / Redis; Creative: Three.js / Blender / Figma; Delivery: Git / GitHub / Docker / Vercel / Linux / VS Code; Stack selection: Tools are selected according to project requirements." />
-
-<a name="voxx-10"></a>
-
-<img src="assets/immersive/panel-10.svg" width="100%" alt="System architecture — Overview: Modular foundations. The architecture is illustrative, not a claim about any deployed project." />
-
-<img src="assets/cinematic/architecture.svg" width="100%" alt="Illustrative System architecture" />
-
-<a name="voxx-11"></a>
-
-<img src="assets/immersive/panel-11.svg" width="100%" alt="Industry solutions — Overview: Purpose-built digital experiences.; Hospitality: Guest-facing sites, enquiry forms and operational dashboard concepts.; Retail: Product catalogues, storefronts and inventory interfaces.; Startups: MVPs, landing pages and product validation.; Professional services: Service websites, booking integrations and reporting." />
-
-<a name="voxx-12"></a>
-
-<img src="assets/immersive/panel-12.svg" width="100%" alt="Project showcase — Explore the work: Browse public repositories and ongoing development." />
-
-<a href="https://github.com/VOXX-DIGITAL?tab=repositories"><img src="assets/immersive/browse-12.svg" width="60%" alt="Project showcase" /></a>
-
-<a name="voxx-13"></a>
-
-<img src="assets/immersive/panel-13.svg" width="100%" alt="Engineering workflow — Overview: From discovery to iteration.; Discover: Clarify audience, requirements and success criteria.; Design: Map flows, prototype interfaces and agree on scope.; Engineer: Implement modular components and documented integrations.; Validate: Test core journeys, accessibility and failure states.; Deliver: Deploy with clear configuration and handover notes.; Evolve: Review feedback and prioritize improvements." />
-
-<a name="voxx-14"></a>
-
-<img src="assets/immersive/panel-14.svg" width="100%" alt="Quality principles — Principle 1: Accessible interfaces and readable content.; Principle 2: Explicit permissions and careful handling of data.; Principle 3: Maintainable code, clear documentation and repeatable builds.; Principle 4: Performance budgets and graceful degradation." />
-
-<a name="voxx-15"></a>
-
-<img src="assets/immersive/panel-15.svg" width="100%" alt="GitHub activity — Engineering footprint: View current public activity directly on GitHub." />
-
-<a href="https://github.com/VOXX-DIGITAL"><img src="assets/immersive/browse-15.svg" width="60%" alt="GitHub activity" /></a>
-
-<a name="voxx-16"></a>
-
-<img src="assets/immersive/panel-16.svg" width="100%" alt="Connect with VOXX — Start a conversation: Share your project goals, timeline and requirements." />
-
-<div align="center">
-<a href="https://voxx.site"><img src="assets/immersive/social-0.svg" width="31%" alt="Website" /></a>
-<a href="https://www.instagram.com/voxx_site/"><img src="assets/immersive/social-1.svg" width="31%" alt="Instagram" /></a>
-<a href="https://t.me/voxxsite"><img src="assets/immersive/social-2.svg" width="31%" alt="Telegram" /></a>
-<a href="https://wa.me/918485800930"><img src="assets/immersive/social-3.svg" width="31%" alt="WhatsApp" /></a>
-<a href="https://github.com/VOXX-DIGITAL"><img src="assets/immersive/social-4.svg" width="31%" alt="GitHub" /></a>
-<a href="mailto:voxxdigital12@gmail.com"><img src="assets/immersive/social-5.svg" width="31%" alt="Email" /></a>
-</div>
-
-<img src="assets/cinematic/closing.svg" width="100%" alt="Build what comes next" />
+<p align="center"><img src="assets/connect.svg" width="100%" alt="Connect" /></p>
+<p align="center">
+<a href="https://voxx.site"><img alt="Website" src="https://img.shields.io/badge/Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://instagram.com/voxx_site/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://t.me/voxxsite"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+<p align="center"><b>BEYOND CODE. BEYOND ORDINARY.</b></p>
