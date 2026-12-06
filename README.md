@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/nexus/logo.png" width="230" alt="VOXX DIGITAL circular logo" /></p>
 
-<p align="center"><img src="assets/nexus/violet/hero.svg" width="100%" alt="VOXX DIGITAL — Build, Automate, Scale" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/hero.png" width="100%" alt="VOXX DIGITAL — Build, Automate, Scale" /></p>
 
 <p align="center">
 <a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-7047C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -10,51 +10,51 @@
 <a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-B45359?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center"><img src="assets/nexus/violet/studio.svg" width="100%" alt="studio" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/studio.png" width="100%" alt="studio" /></p>
 
 Independent digital development studio focused on software engineering, creative technology and intelligent automation.
 
-<p align="center"><img src="assets/nexus/violet/projects.svg" width="100%" alt="projects" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/projects.png" width="100%" alt="projects" /></p>
 
-<p align="center"><a href="https://voxx.in"><img src="assets/nexus/violet/project-0.svg" width="100%" alt="VOXX SMART ENGINE: Modular platform architecture" /></a></p>
+<p align="center"><a href="https://voxx.in"><img src="assets/nexus/portfolio-v62/showcase-1.png" width="100%" alt="VOXX SMART ENGINE: Modular platform architecture" /></a></p>
 
-<p align="center"><a href="https://voxx.in">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/VOX-SMM-AI">Source code</a></p>
+<p align="center"><a href="https://voxx.in"><img src="https://img.shields.io/badge/Live_website-7950C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live website" /></a> <a href="https://github.com/VOXX-DIGITAL/VOX-SMM-AI"><img src="https://img.shields.io/badge/Source_code-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a></p>
 
-<p align="center"><a href="https://voxxadminconsole.netlify.app"><img src="assets/nexus/violet/project-1.svg" width="100%" alt="VOXX KEY: Software licensing and device authorization" /></a></p>
+<p align="center"><a href="https://voxxadminconsole.netlify.app"><img src="assets/nexus/portfolio-v62/showcase-2.png" width="100%" alt="VOXX KEY: Software licensing and device authorization" /></a></p>
 
-<p align="center"><a href="https://voxxadminconsole.netlify.app">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/VoxxKEY">Source code</a></p>
+<p align="center"><a href="https://voxxadminconsole.netlify.app"><img src="https://img.shields.io/badge/Live_website-2689C4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live website" /></a> <a href="https://github.com/VOXX-DIGITAL/VoxxKEY"><img src="https://img.shields.io/badge/Source_code-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a></p>
 
-<p align="center"><a href="https://portfoliovox.vercel.app"><img src="assets/nexus/violet/project-2.svg" width="100%" alt="SISIREY.VOX: Developer portfolio with VOX NEXUS AI" /></a></p>
+<p align="center"><a href="https://portfoliovox.vercel.app"><img src="assets/nexus/portfolio-v62/showcase-3.png" width="100%" alt="SISIREY.VOX: Developer portfolio with VOX NEXUS AI" /></a></p>
 
-<p align="center"><a href="https://portfoliovox.vercel.app">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/Sisirey-Portfolio">Source code</a></p>
+<p align="center"><a href="https://portfoliovox.vercel.app"><img src="https://img.shields.io/badge/Live_website-168D70?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live website" /></a> <a href="https://github.com/VOXX-DIGITAL/Sisirey-Portfolio"><img src="https://img.shields.io/badge/Source_code-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a></p>
 
-<p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="assets/nexus/violet/project-3.svg" width="100%" alt="LOVORA MEOW: Interactive digital experiences" /></a></p>
+<p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="assets/nexus/portfolio-v62/showcase-4.png" width="100%" alt="LOVORA MEOW: Interactive digital experiences" /></a></p>
 
-<p align="center"><a href="https://lovorameowbysisirey.vercel.app">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/Lovora-By-Sisirey">Source code</a></p>
+<p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="https://img.shields.io/badge/Live_website-C94C91?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live website" /></a> <a href="https://github.com/VOXX-DIGITAL/Lovora-By-Sisirey"><img src="https://img.shields.io/badge/Source_code-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a></p>
 
-<p align="center"><a href="https://ratanchinese.vercel.app"><img src="assets/nexus/violet/project-4.svg" width="100%" alt="RATAN CHINESE: Digital menu and customer requests" /></a></p>
+<p align="center"><a href="https://ratanchinese.vercel.app"><img src="assets/nexus/portfolio-v62/showcase-5.png" width="100%" alt="RATAN CHINESE: Digital menu and customer requests" /></a></p>
 
-<p align="center"><a href="https://ratanchinese.vercel.app">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/Lalalal">Source code</a></p>
+<p align="center"><a href="https://ratanchinese.vercel.app"><img src="https://img.shields.io/badge/Live_website-C77B32?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live website" /></a> <a href="https://github.com/VOXX-DIGITAL/Lalalal"><img src="https://img.shields.io/badge/Source_code-30363D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a></p>
 
-<p align="center"><img src="assets/nexus/violet/services.svg" width="100%" alt="services" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/services.png" width="100%" alt="services" /></p>
 
-<p align="center"><img src="assets/nexus/violet/card-0.svg" width="100%" alt="Web engineering" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/card-0.png" width="100%" alt="Web engineering" /></p>
 
-<p align="center"><img src="assets/nexus/violet/card-1.svg" width="100%" alt="Creative technology" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/card-1.png" width="100%" alt="Creative technology" /></p>
 
-<p align="center"><img src="assets/nexus/violet/card-2.svg" width="100%" alt="AI integration" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/card-2.png" width="100%" alt="AI integration" /></p>
 
-<p align="center"><img src="assets/nexus/violet/card-3.svg" width="100%" alt="Platform systems" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/card-3.png" width="100%" alt="Platform systems" /></p>
 
-<p align="center"><img src="assets/nexus/violet/card-4.svg" width="100%" alt="Backend and data" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/card-4.png" width="100%" alt="Backend and data" /></p>
 
-<p align="center"><img src="assets/nexus/violet/card-5.svg" width="100%" alt="Cloud delivery" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/card-5.png" width="100%" alt="Cloud delivery" /></p>
 
-<p align="center"><img src="assets/nexus/violet/stack.svg" width="100%" alt="stack" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/stack.png" width="100%" alt="stack" /></p>
 
 Tools for current and prospective projects.
 
-<p align="center"><img src="assets/nexus/violet/category-0.svg" width="100%" alt="Frontend" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/category-0.png" width="100%" alt="Frontend" /></p>
 
 <p align="center">
 <a href="https://html.spec.whatwg.org"><img src="assets/nexus/tool-cards/html.svg" width="23%" alt="HTML" /></a>
@@ -75,7 +75,7 @@ Tools for current and prospective projects.
 <a href="https://threejs.org"><img src="assets/nexus/tool-cards/three-js.svg" width="23%" alt="Three.js" /></a>
 </p>
 
-<p align="center"><img src="assets/nexus/violet/category-1.svg" width="100%" alt="Backend" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/category-1.png" width="100%" alt="Backend" /></p>
 
 <p align="center">
 <a href="https://nodejs.org"><img src="assets/nexus/tool-cards/node-js.svg" width="23%" alt="Node.js" /></a>
@@ -95,7 +95,7 @@ Tools for current and prospective projects.
 <br/>
 </p>
 
-<p align="center"><img src="assets/nexus/violet/category-2.svg" width="100%" alt="Data &amp; storage" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/category-2.png" width="100%" alt="Data &amp; storage" /></p>
 
 <p align="center">
 <a href="https://supabase.com"><img src="assets/nexus/tool-cards/supabase.svg" width="23%" alt="Supabase" /></a>
@@ -110,7 +110,7 @@ Tools for current and prospective projects.
 <br/>
 </p>
 
-<p align="center"><img src="assets/nexus/violet/category-3.svg" width="100%" alt="Cloud &amp; DevOps" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/category-3.png" width="100%" alt="Cloud &amp; DevOps" /></p>
 
 <p align="center">
 <a href="https://git-scm.com"><img src="assets/nexus/tool-cards/git.svg" width="23%" alt="Git" /></a>
@@ -130,7 +130,7 @@ Tools for current and prospective projects.
 <br/>
 </p>
 
-<p align="center"><img src="assets/nexus/violet/category-4.svg" width="100%" alt="Development &amp; design" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/category-4.png" width="100%" alt="Development &amp; design" /></p>
 
 <p align="center">
 <a href="https://code.visualstudio.com"><img src="assets/nexus/tool-cards/vs-code.svg" width="23%" alt="VS Code" /></a>
@@ -150,7 +150,7 @@ Tools for current and prospective projects.
 <br/>
 </p>
 
-<p align="center"><img src="assets/nexus/violet/category-5.svg" width="100%" alt="AI &amp; developer tools" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/category-5.png" width="100%" alt="AI &amp; developer tools" /></p>
 
 <p align="center">
 <a href="https://chatgpt.com"><img src="assets/nexus/tool-cards/chatgpt.svg" width="23%" alt="ChatGPT" /></a>
@@ -166,9 +166,9 @@ Tools for current and prospective projects.
 </p>
 
 
-<p align="center"><img src="assets/nexus/violet/workflow.svg" width="100%" alt="workflow" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/workflow.png" width="100%" alt="workflow" /></p>
 
-<p align="center"><img src="assets/nexus/violet/activity.svg" width="100%" alt="activity" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/activity.png" width="100%" alt="activity" /></p>
 
 <details>
 <summary>Contribution graphics and statistics</summary>
@@ -183,11 +183,11 @@ Tools for current and prospective projects.
 
 </details>
 
-<p align="center"><img src="assets/nexus/violet/connect.svg" width="100%" alt="connect" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/connect.png" width="100%" alt="connect" /></p>
 
 <p align="center"><img src="assets/nexus/logo.png" width="120" alt="VOXX DIGITAL" /></p>
 
-<p align="center"><img src="assets/nexus/violet/footer.svg" width="100%" alt="footer" /></p>
+<p align="center"><img src="assets/nexus/portfolio-v62/footer.png" width="100%" alt="footer" /></p>
 
 <p align="center">
 <a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-7047C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
