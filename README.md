@@ -1,42 +1,38 @@
-<p align="center"><img src="assets/nexus/logo.png" width="230" alt="VOXX DIGITAL" /></p>
-<h1 align="center">VOXX DIGITAL</h1>
-<p align="center"><b>BUILD · AUTOMATE · SCALE</b></p>
-<p align="center">Beyond Code. Beyond Ordinary.</p>
+<p align="center"><img src="assets/nexus/logo.png" width="230" alt="VOXX DIGITAL circular logo" /></p>
+
+<p align="center"><img src="assets/nexus/violet/hero.svg" width="100%" alt="VOXX DIGITAL — Build, Automate, Scale" /></p>
 
 <p align="center">
-<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-35313f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-35313f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-35313f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-35313f?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://wa.me/918485800930"><img src="https://img.shields.io/badge/WhatsApp%20Business-35313f?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp Business" /></a>
-<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-35313f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-5700B5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-5700B5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-5700B5?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-5700B5?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-5700B5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
-
-## 01 / The studio
+<p align="center"><img src="assets/nexus/violet/studio.svg" width="100%" alt="studio" /></p>
 
 Independent digital development studio focused on software engineering, creative technology and intelligent automation.
 
-## 02 / What we build
+<p align="center"><img src="assets/nexus/violet/services.svg" width="100%" alt="services" /></p>
 
-**Web engineering** — Responsive websites and full-stack applications.
+<p align="center"><img src="assets/nexus/violet/card-0.svg" width="100%" alt="Web engineering" /></p>
 
-**Creative technology** — Interactive interfaces and motion.
+<p align="center"><img src="assets/nexus/violet/card-1.svg" width="100%" alt="Creative technology" /></p>
 
-**AI integration** — Assistants and API integrations.
+<p align="center"><img src="assets/nexus/violet/card-2.svg" width="100%" alt="AI integration" /></p>
 
-**Platform systems** — Modular business tools.
+<p align="center"><img src="assets/nexus/violet/card-3.svg" width="100%" alt="Platform systems" /></p>
 
-**Backend & data** — APIs, authentication and databases.
+<p align="center"><img src="assets/nexus/violet/card-4.svg" width="100%" alt="Backend and data" /></p>
 
-**Cloud delivery** — Deployment and maintainable releases.
+<p align="center"><img src="assets/nexus/violet/card-5.svg" width="100%" alt="Cloud delivery" /></p>
 
-## 03 / Technology ecosystem
+<p align="center"><img src="assets/nexus/violet/stack.svg" width="100%" alt="stack" /></p>
 
-Tools for current and prospective projects; inclusion does not imply mastery.
+Tools for current and prospective projects.
 
-### Frontend
+<p align="center"><img src="assets/nexus/violet/category-0.svg" width="100%" alt="Frontend" /></p>
 
 <p align="center">
 <a href="https://html.spec.whatwg.org"><img src="assets/nexus/tool-cards/html.svg" width="23%" alt="HTML" /></a>
@@ -57,7 +53,7 @@ Tools for current and prospective projects; inclusion does not imply mastery.
 <a href="https://threejs.org"><img src="assets/nexus/tool-cards/three-js.svg" width="23%" alt="Three.js" /></a>
 </p>
 
-### Backend
+<p align="center"><img src="assets/nexus/violet/category-1.svg" width="100%" alt="Backend" /></p>
 
 <p align="center">
 <a href="https://nodejs.org"><img src="assets/nexus/tool-cards/node-js.svg" width="23%" alt="Node.js" /></a>
@@ -77,7 +73,7 @@ Tools for current and prospective projects; inclusion does not imply mastery.
 <br/>
 </p>
 
-### Data & storage
+<p align="center"><img src="assets/nexus/violet/category-2.svg" width="100%" alt="Data &amp; storage" /></p>
 
 <p align="center">
 <a href="https://supabase.com"><img src="assets/nexus/tool-cards/supabase.svg" width="23%" alt="Supabase" /></a>
@@ -92,7 +88,7 @@ Tools for current and prospective projects; inclusion does not imply mastery.
 <br/>
 </p>
 
-### Cloud & DevOps
+<p align="center"><img src="assets/nexus/violet/category-3.svg" width="100%" alt="Cloud &amp; DevOps" /></p>
 
 <p align="center">
 <a href="https://git-scm.com"><img src="assets/nexus/tool-cards/git.svg" width="23%" alt="Git" /></a>
@@ -112,7 +108,7 @@ Tools for current and prospective projects; inclusion does not imply mastery.
 <br/>
 </p>
 
-### Development & design
+<p align="center"><img src="assets/nexus/violet/category-4.svg" width="100%" alt="Development &amp; design" /></p>
 
 <p align="center">
 <a href="https://code.visualstudio.com"><img src="assets/nexus/tool-cards/vs-code.svg" width="23%" alt="VS Code" /></a>
@@ -132,7 +128,7 @@ Tools for current and prospective projects; inclusion does not imply mastery.
 <br/>
 </p>
 
-### AI & developer tools
+<p align="center"><img src="assets/nexus/violet/category-5.svg" width="100%" alt="AI &amp; developer tools" /></p>
 
 <p align="center">
 <a href="https://chatgpt.com"><img src="assets/nexus/tool-cards/chatgpt.svg" width="23%" alt="ChatGPT" /></a>
@@ -147,25 +143,24 @@ Tools for current and prospective projects; inclusion does not imply mastery.
 <br/>
 </p>
 
-## 04 / Selected work
 
-**VOXX Smart Engine** — Modular platform architecture.
+<p align="center"><img src="assets/nexus/violet/projects.svg" width="100%" alt="projects" /></p>
 
-**VOXX KEY** — Software licensing and authentication.
+<p align="center"><a href="https://voxx.in"><img src="assets/nexus/violet/project-0.svg" width="100%" alt="VOXX SMART ENGINE: Modular platform architecture" /></a></p>
 
-**SISIREY.VOX** — AI-powered developer portfolio.
+<p align="center"><a href="https://github.com/VOXX-DIGITAL/VoxxKEY"><img src="assets/nexus/violet/project-1.svg" width="100%" alt="VOXX KEY: Software licensing and authentication" /></a></p>
 
-**Lovora** — Interactive digital experiences.
+<p align="center"><a href="https://portfoliovox.vercel.app"><img src="assets/nexus/violet/project-2.svg" width="100%" alt="SISIREY.VOX: AI-powered developer portfolio" /></a></p>
 
-**Ratan Chinese** — Restaurant website.
+<p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="assets/nexus/violet/project-3.svg" width="100%" alt="LOVORA: Interactive digital experiences" /></a></p>
+
+<p align="center"><a href="https://ratanchinese.vercel.app"><img src="assets/nexus/violet/project-4.svg" width="100%" alt="RATAN CHINESE: Restaurant website" /></a></p>
 
 [Explore public repositories](https://github.com/VOXX-DIGITAL?tab=repositories)
 
-## 05 / Engineering approach
+<p align="center"><img src="assets/nexus/violet/workflow.svg" width="100%" alt="workflow" /></p>
 
-Discover → Design → Build → Validate → Deploy
-
-## 06 / Activity
+<p align="center"><img src="assets/nexus/violet/activity.svg" width="100%" alt="activity" /></p>
 
 <details>
 <summary>Contribution graphics and statistics</summary>
@@ -180,16 +175,16 @@ Discover → Design → Build → Validate → Deploy
 
 </details>
 
----
+<p align="center"><img src="assets/nexus/violet/connect.svg" width="100%" alt="connect" /></p>
 
 <p align="center"><img src="assets/nexus/logo.png" width="120" alt="VOXX DIGITAL" /></p>
-<h3 align="center">Beyond Code. Beyond Ordinary.</h3>
+
+<p align="center"><img src="assets/nexus/violet/footer.svg" width="100%" alt="footer" /></p>
 
 <p align="center">
-<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-35313f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-35313f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-35313f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-35313f?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://wa.me/918485800930"><img src="https://img.shields.io/badge/WhatsApp%20Business-35313f?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp Business" /></a>
-<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-35313f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-5700B5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-5700B5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-5700B5?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-5700B5?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-5700B5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
