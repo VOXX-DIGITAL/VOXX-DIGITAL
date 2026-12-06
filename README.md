@@ -18,7 +18,7 @@ Independent digital development studio focused on software engineering, creative
 
 <p align="center"><a href="https://voxx.in"><img src="assets/nexus/tech-v71/showcase-1.svg" width="100%" alt="VOXX SMART ENGINE: Modular platform architecture" /></a></p>
 
-<p align="center"><a href="https://voxx.in"><img src="assets/nexus/live-v72/project-1.webp" width="100%" alt="Website screenshot: https://voxx.in" /></a></p>
+<p align="center"><a href="https://voxx.in"><img src="assets/nexus/live-v72/project-1.webp?v=73" width="100%" alt="Website screenshot: https://voxx.in" /></a></p>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=react,ts,supabase&amp;theme=dark" height="36" alt="React, TypeScript, Supabase" /></p>
 
@@ -26,7 +26,7 @@ Independent digital development studio focused on software engineering, creative
 
 <p align="center"><a href="https://voxxadminconsole.netlify.app"><img src="assets/nexus/tech-v71/showcase-2.svg" width="100%" alt="VOXX KEY: Software licensing and device authorization" /></a></p>
 
-<p align="center"><a href="https://voxxadminconsole.netlify.app"><img src="assets/nexus/live-v72/project-2.webp" width="100%" alt="Website screenshot: https://voxxadminconsole.netlify.app" /></a></p>
+<p align="center"><a href="https://voxxadminconsole.netlify.app"><img src="assets/nexus/live-v72/project-2.webp?v=73" width="100%" alt="Website screenshot: https://voxxadminconsole.netlify.app" /></a></p>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" height="36" alt="Node.js, Express" /> <img src="https://img.shields.io/badge/Turso-20232B?style=for-the-badge&amp;logo=turso&amp;logoColor=4FF8D2" height="30" alt="Turso" /></p>
 
@@ -34,7 +34,7 @@ Independent digital development studio focused on software engineering, creative
 
 <p align="center"><a href="https://portfoliovox.vercel.app"><img src="assets/nexus/tech-v71/showcase-3.svg" width="100%" alt="SISIREY.VOX: Developer portfolio with VOX NEXUS AI" /></a></p>
 
-<p align="center"><a href="https://portfoliovox.vercel.app"><img src="assets/nexus/live-v72/project-3.webp" width="100%" alt="Website screenshot: https://portfoliovox.vercel.app" /></a></p>
+<p align="center"><a href="https://portfoliovox.vercel.app"><img src="assets/nexus/live-v72/project-3.webp?v=73" width="100%" alt="Website screenshot: https://portfoliovox.vercel.app" /></a></p>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=js,vercel&amp;theme=dark" height="36" alt="JavaScript, Vercel" /> <img src="https://img.shields.io/badge/Groq-20232B?style=for-the-badge&amp;logo=groq&amp;logoColor=F55036" height="30" alt="Groq" /></p>
 
@@ -42,7 +42,7 @@ Independent digital development studio focused on software engineering, creative
 
 <p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="assets/nexus/tech-v71/showcase-4.svg" width="100%" alt="LOVORA MEOW: Interactive digital experiences" /></a></p>
 
-<p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="assets/nexus/live-v72/project-4.webp" width="100%" alt="Website screenshot: https://lovorameowbysisirey.vercel.app" /></a></p>
+<p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="assets/nexus/live-v72/project-4.webp?v=73" width="100%" alt="Website screenshot: https://lovorameowbysisirey.vercel.app" /></a></p>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=react,ts&amp;theme=dark" height="36" alt="React, TypeScript" /> <img src="https://img.shields.io/badge/Framer%20Motion-20232B?style=for-the-badge&amp;logo=framer&amp;logoColor=EAB5FF" height="30" alt="Framer Motion" /></p>
 
@@ -50,7 +50,7 @@ Independent digital development studio focused on software engineering, creative
 
 <p align="center"><a href="https://ratanchinese.vercel.app"><img src="assets/nexus/tech-v71/showcase-5.svg" width="100%" alt="RATAN CHINESE: Digital menu and customer requests" /></a></p>
 
-<p align="center"><a href="https://ratanchinese.vercel.app"><img src="assets/nexus/live-v72/project-5.webp" width="100%" alt="Website screenshot: https://ratanchinese.vercel.app" /></a></p>
+<p align="center"><a href="https://ratanchinese.vercel.app"><img src="assets/nexus/live-v72/project-5.webp?v=73" width="100%" alt="Website screenshot: https://ratanchinese.vercel.app" /></a></p>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js&amp;theme=dark" height="36" alt="HTML, CSS, JavaScript" /></p>
 
