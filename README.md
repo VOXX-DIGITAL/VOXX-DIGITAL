@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/nexus/logo.png" width="230" alt="VOXX DIGITAL circular logo" /></p>
 
-<p align="center"><img src="assets/nexus/portfolio-v62/hero.png" width="100%" alt="VOXX DIGITAL — Build, Automate, Scale" /></p>
+<p align="center"><img src="assets/nexus/motion-v63/hero.gif" width="100%" alt="VOXX DIGITAL — Build, Automate, Scale" /></p>
 
 <p align="center">
 <a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-7047C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -170,8 +170,6 @@ Tools for current and prospective projects.
 
 <p align="center"><img src="assets/nexus/portfolio-v62/activity.png" width="100%" alt="activity" /></p>
 
-<details>
-<summary>Contribution graphics and statistics</summary>
 
 <p align="center"><img src="assets/nexus/stats.svg" width="100%" alt="stats" /></p>
 
@@ -181,7 +179,7 @@ Tools for current and prospective projects.
 
 <p align="center"><img src="assets/nexus/snake.svg" width="100%" alt="snake" /></p>
 
-</details>
+
 
 <p align="center"><img src="assets/nexus/portfolio-v62/connect.png" width="100%" alt="connect" /></p>
 
