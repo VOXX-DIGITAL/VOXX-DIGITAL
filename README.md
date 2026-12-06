@@ -3,16 +3,38 @@
 <p align="center"><img src="assets/nexus/violet/hero.svg" width="100%" alt="VOXX DIGITAL — Build, Automate, Scale" /></p>
 
 <p align="center">
-<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-5700B5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-5700B5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-5700B5?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-5700B5?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-5700B5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-7047C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-B45359?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center"><img src="assets/nexus/violet/studio.svg" width="100%" alt="studio" /></p>
 
 Independent digital development studio focused on software engineering, creative technology and intelligent automation.
+
+<p align="center"><img src="assets/nexus/violet/projects.svg" width="100%" alt="projects" /></p>
+
+<p align="center"><a href="https://voxx.in"><img src="assets/nexus/violet/project-0.svg" width="100%" alt="VOXX SMART ENGINE: Modular platform architecture" /></a></p>
+
+<p align="center"><a href="https://voxx.in">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/VOX-SMM-AI">Source code</a></p>
+
+<p align="center"><a href="https://voxxadminconsole.netlify.app"><img src="assets/nexus/violet/project-1.svg" width="100%" alt="VOXX KEY: Software licensing and device authorization" /></a></p>
+
+<p align="center"><a href="https://voxxadminconsole.netlify.app">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/VoxxKEY">Source code</a></p>
+
+<p align="center"><a href="https://portfoliovox.vercel.app"><img src="assets/nexus/violet/project-2.svg" width="100%" alt="SISIREY.VOX: Developer portfolio with VOX NEXUS AI" /></a></p>
+
+<p align="center"><a href="https://portfoliovox.vercel.app">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/Sisirey-Portfolio">Source code</a></p>
+
+<p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="assets/nexus/violet/project-3.svg" width="100%" alt="LOVORA MEOW: Interactive digital experiences" /></a></p>
+
+<p align="center"><a href="https://lovorameowbysisirey.vercel.app">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/Lovora-By-Sisirey">Source code</a></p>
+
+<p align="center"><a href="https://ratanchinese.vercel.app"><img src="assets/nexus/violet/project-4.svg" width="100%" alt="RATAN CHINESE: Digital menu and customer requests" /></a></p>
+
+<p align="center"><a href="https://ratanchinese.vercel.app">Live website</a> · <a href="https://github.com/VOXX-DIGITAL/Lalalal">Source code</a></p>
 
 <p align="center"><img src="assets/nexus/violet/services.svg" width="100%" alt="services" /></p>
 
@@ -144,20 +166,6 @@ Tools for current and prospective projects.
 </p>
 
 
-<p align="center"><img src="assets/nexus/violet/projects.svg" width="100%" alt="projects" /></p>
-
-<p align="center"><a href="https://voxx.in"><img src="assets/nexus/violet/project-0.svg" width="100%" alt="VOXX SMART ENGINE: Modular platform architecture" /></a></p>
-
-<p align="center"><a href="https://github.com/VOXX-DIGITAL/VoxxKEY"><img src="assets/nexus/violet/project-1.svg" width="100%" alt="VOXX KEY: Software licensing and authentication" /></a></p>
-
-<p align="center"><a href="https://portfoliovox.vercel.app"><img src="assets/nexus/violet/project-2.svg" width="100%" alt="SISIREY.VOX: AI-powered developer portfolio" /></a></p>
-
-<p align="center"><a href="https://lovorameowbysisirey.vercel.app"><img src="assets/nexus/violet/project-3.svg" width="100%" alt="LOVORA: Interactive digital experiences" /></a></p>
-
-<p align="center"><a href="https://ratanchinese.vercel.app"><img src="assets/nexus/violet/project-4.svg" width="100%" alt="RATAN CHINESE: Restaurant website" /></a></p>
-
-[Explore public repositories](https://github.com/VOXX-DIGITAL?tab=repositories)
-
 <p align="center"><img src="assets/nexus/violet/workflow.svg" width="100%" alt="workflow" /></p>
 
 <p align="center"><img src="assets/nexus/violet/activity.svg" width="100%" alt="activity" /></p>
@@ -182,9 +190,9 @@ Tools for current and prospective projects.
 <p align="center"><img src="assets/nexus/violet/footer.svg" width="100%" alt="footer" /></p>
 
 <p align="center">
-<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-5700B5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-5700B5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-5700B5?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-5700B5?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-5700B5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-7047C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-B45359?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
