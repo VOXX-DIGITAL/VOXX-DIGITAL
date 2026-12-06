@@ -1,0 +1,26 @@
+name: VOXX intelligence
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 1,13 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: voxx-intelligence
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/intelligence.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/nexus/intelligence/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh portfolio intelligence'
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
