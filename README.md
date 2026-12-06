@@ -1,43 +1,42 @@
-<p align="center"><img src="assets/nexus/logo.png" width="250" alt="VOXX DIGITAL circular logo" /></p>
-
-<p align="center"><img src="assets/nexus/hero.svg" width="100%" alt="VOXX DIGITAL — Beyond Code. Beyond Ordinary." /></p>
+<p align="center"><img src="assets/nexus/logo.png" width="230" alt="VOXX DIGITAL" /></p>
+<h1 align="center">VOXX DIGITAL</h1>
+<p align="center"><b>BUILD · AUTOMATE · SCALE</b></p>
+<p align="center">Beyond Code. Beyond Ordinary.</p>
 
 <p align="center">
-<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-229ed9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://wa.me/918485800930"><img src="https://img.shields.io/badge/WhatsApp%20Business-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp Business" /></a>
-<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-35313f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-35313f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-35313f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-35313f?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://wa.me/918485800930"><img src="https://img.shields.io/badge/WhatsApp%20Business-35313f?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp Business" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-35313f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center"><img src="assets/nexus/studio.svg" width="100%" alt="studio" /></p>
+---
 
-**Independent digital development studio.** VOXX DIGITAL brings together software engineering, creative technology and intelligent automation. Our focus is practical digital products with a distinctive identity, clear architecture and maintainable delivery.
+## 01 / The studio
 
-We approach each project through discovery, prototyping, implementation and validation. The goal is to make technology useful, accessible and adaptable rather than adding complexity for its own sake.
+Independent digital development studio focused on software engineering, creative technology and intelligent automation.
 
-<p align="center"><img src="assets/nexus/services.svg" width="100%" alt="services" /></p>
+## 02 / What we build
 
-<p align="center"><img src="assets/nexus/card-0.svg" width="100%" alt="Web engineering: Responsive sites, dashboards and full-stack applications." /></p>
+**Web engineering** — Responsive websites and full-stack applications.
 
-<p align="center"><img src="assets/nexus/card-1.svg" width="100%" alt="Creative technology: Interactive interfaces, motion and immersive web concepts." /></p>
+**Creative technology** — Interactive interfaces and motion.
 
-<p align="center"><img src="assets/nexus/card-2.svg" width="100%" alt="AI & automation: Assistants, API integrations and repeatable workflows." /></p>
+**AI integration** — Assistants and API integrations.
 
-<p align="center"><img src="assets/nexus/card-3.svg" width="100%" alt="Platform systems: SaaS prototypes, business tools and modular integrations." /></p>
+**Platform systems** — Modular business tools.
 
-<p align="center"><img src="assets/nexus/card-4.svg" width="100%" alt="Backend & data: API design, authentication and database architecture." /></p>
+**Backend & data** — APIs, authentication and databases.
 
-<p align="center"><img src="assets/nexus/card-5.svg" width="100%" alt="Cloud delivery: Deployment, monitoring and maintainable releases." /></p>
+**Cloud delivery** — Deployment and maintainable releases.
 
-<p align="center"><img src="assets/nexus/stack.svg" width="100%" alt="stack" /></p>
+## 03 / Technology ecosystem
 
-<p align="center"><img src="assets/nexus/orbit.svg" width="100%" alt="orbit" /></p>
+Tools for current and prospective projects; inclusion does not imply mastery.
 
-Technology ecosystem for current and prospective projects; inclusion does not imply mastery or a completed client deployment.
-
-<p align="center"><img src="assets/nexus/categories/category-1.svg" width="100%" alt="FRONTEND" /></p>
+### Frontend
 
 <p align="center">
 <a href="https://html.spec.whatwg.org"><img src="assets/nexus/tool-cards/html.svg" width="23%" alt="HTML" /></a>
@@ -58,7 +57,7 @@ Technology ecosystem for current and prospective projects; inclusion does not im
 <a href="https://threejs.org"><img src="assets/nexus/tool-cards/three-js.svg" width="23%" alt="Three.js" /></a>
 </p>
 
-<p align="center"><img src="assets/nexus/categories/category-2.svg" width="100%" alt="BACKEND" /></p>
+### Backend
 
 <p align="center">
 <a href="https://nodejs.org"><img src="assets/nexus/tool-cards/node-js.svg" width="23%" alt="Node.js" /></a>
@@ -78,7 +77,7 @@ Technology ecosystem for current and prospective projects; inclusion does not im
 <br/>
 </p>
 
-<p align="center"><img src="assets/nexus/categories/category-3.svg" width="100%" alt="DATA" /></p>
+### Data & storage
 
 <p align="center">
 <a href="https://supabase.com"><img src="assets/nexus/tool-cards/supabase.svg" width="23%" alt="Supabase" /></a>
@@ -93,7 +92,7 @@ Technology ecosystem for current and prospective projects; inclusion does not im
 <br/>
 </p>
 
-<p align="center"><img src="assets/nexus/categories/category-4.svg" width="100%" alt="INFRASTRUCTURE" /></p>
+### Cloud & DevOps
 
 <p align="center">
 <a href="https://git-scm.com"><img src="assets/nexus/tool-cards/git.svg" width="23%" alt="Git" /></a>
@@ -113,7 +112,7 @@ Technology ecosystem for current and prospective projects; inclusion does not im
 <br/>
 </p>
 
-<p align="center"><img src="assets/nexus/categories/category-5.svg" width="100%" alt="DEVELOPER &amp; CREATIVE" /></p>
+### Development & design
 
 <p align="center">
 <a href="https://code.visualstudio.com"><img src="assets/nexus/tool-cards/vs-code.svg" width="23%" alt="VS Code" /></a>
@@ -133,9 +132,7 @@ Technology ecosystem for current and prospective projects; inclusion does not im
 <br/>
 </p>
 
-<p align="center"><img src="assets/nexus/ai.svg" width="100%" alt="ai" /></p>
-
-<p align="center"><img src="assets/nexus/categories/category-6.svg" width="100%" alt="AI &amp; DEVELOPER TOOLS" /></p>
+### AI & developer tools
 
 <p align="center">
 <a href="https://chatgpt.com"><img src="assets/nexus/tool-cards/chatgpt.svg" width="23%" alt="ChatGPT" /></a>
@@ -150,28 +147,28 @@ Technology ecosystem for current and prospective projects; inclusion does not im
 <br/>
 </p>
 
-AI-assisted development includes prototyping, structured outputs, integration design, evaluation and human review. Model choice depends on latency, cost, reliability and privacy requirements.
+## 04 / Selected work
 
-<p align="center"><img src="assets/nexus/projects.svg" width="100%" alt="projects" /></p>
+**VOXX Smart Engine** — Modular platform architecture.
 
-<p align="center"><img src="assets/nexus/project-0.svg" width="100%" alt="STUDIO WEBSITE: Brand identity and digital presence" /></p>
+**VOXX KEY** — Software licensing and authentication.
 
-<p align="center"><img src="assets/nexus/project-1.svg" width="100%" alt="INTELLIGENT APPLICATIONS: AI-assisted tools and business workflows" /></p>
+**SISIREY.VOX** — AI-powered developer portfolio.
 
-<p align="center"><img src="assets/nexus/project-2.svg" width="100%" alt="CREATIVE WEB: Motion and interactive interface concepts" /></p>
+**Lovora** — Interactive digital experiences.
 
-[Visit the studio website](https://voxx.site) · [Explore public repositories](https://github.com/VOXX-DIGITAL?tab=repositories)
+**Ratan Chinese** — Restaurant website.
 
-<p align="center"><img src="assets/nexus/workflow.svg" width="100%" alt="workflow" /></p>
+[Explore public repositories](https://github.com/VOXX-DIGITAL?tab=repositories)
 
-<p align="center"><img src="assets/nexus/pipeline.svg" width="100%" alt="Discover, design, build, validate, deploy" /></p>
+## 05 / Engineering approach
 
-**Quality principles:** accessible interfaces, explicit permissions, documented integrations, repeatable builds and performance-aware design.
+Discover → Design → Build → Validate → Deploy
 
-<p align="center"><img src="assets/nexus/activity.svg" width="100%" alt="activity" /></p>
+## 06 / Activity
 
 <details>
-<summary><b>Explore contribution graphics, statistics and languages</b></summary>
+<summary>Contribution graphics and statistics</summary>
 
 <p align="center"><img src="assets/nexus/stats.svg" width="100%" alt="stats" /></p>
 
@@ -183,21 +180,16 @@ AI-assisted development includes prototyping, structured outputs, integration de
 
 </details>
 
-[View public GitHub activity](https://github.com/VOXX-DIGITAL)
+---
 
-<p align="center"><img src="assets/nexus/footer-0.svg" width="100%" alt="Build the future" /></p>
-<p align="center"><img src="assets/nexus/footer-1.svg" width="100%" alt="Design develop disrupt" /></p>
-<p align="center"><img src="assets/nexus/footer-2.svg" width="100%" alt="Let’s create together" /></p>
+<p align="center"><img src="assets/nexus/logo.png" width="120" alt="VOXX DIGITAL" /></p>
+<h3 align="center">Beyond Code. Beyond Ordinary.</h3>
 
 <p align="center">
-<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-6366f1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-e4405f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-229ed9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://wa.me/918485800930"><img src="https://img.shields.io/badge/WhatsApp%20Business-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp Business" /></a>
-<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-35313f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-35313f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-35313f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-35313f?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://wa.me/918485800930"><img src="https://img.shields.io/badge/WhatsApp%20Business-35313f?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp Business" /></a>
+<a href="mailto:voxxdigital12@gmail.com"><img src="https://img.shields.io/badge/Email-35313f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-
-For project enquiries, share your goals, scope and preferred timeline.
-
-<p align="center"><a href="https://voxx.site"><img src="assets/nexus/footer-final.svg" width="100%" alt="VOXX DIGITAL — Beyond Code. Beyond Ordinary." /></a></p>
