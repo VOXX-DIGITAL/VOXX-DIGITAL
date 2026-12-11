@@ -3,7 +3,7 @@
 <p align="center"><img src="assets/nexus/motion-v63/hero.gif" width="100%" alt="VOXX DIGITAL — Build, Automate, Scale" /></p>
 
 <p align="center">
-<a href="https://voxx.site"><img src="https://img.shields.io/badge/Website-7047C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://voxx.in"><img src="https://img.shields.io/badge/Website-7047C9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://github.com/VOXX-DIGITAL"><img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/voxx_site/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://t.me/voxxsite"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
